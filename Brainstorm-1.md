@@ -23,6 +23,9 @@
 - Persistance de la liste (sauvegarde de la liste)
 - éditer nom de la liste
 - Avoir items par défaut préchargés
+- ajouter des items
+- ajouter des items favoris
+
 
 
 ## Vue : Edition Item
@@ -30,15 +33,20 @@
 - Nom de l'item
 - description de l'item
 - quantité
+- unité
 - bouton favoriser
+- bouton OK
+-bouton Cancel
 
 
 ### Fonctionnalités:
-- Créer items liste
-- modifier item liste
-    -- Ajouter catégories
+- Créer item
+- modifier item
 - supprimer item liste
 - sauvegarder l'item dans les favoris
+- retourner à la vue précédente sans prise en compte des modifs
+- retourner à la vue précédente avec prise en compte des modifs
+
 
 
 ## Vue: Liste Favoris
@@ -54,6 +62,7 @@
 
 ## Fonctionnalités
 
+- pouvoir ajouter des catégories aux items
 -pouvoir éditer la quantité d'un item à partir de la vue liste de course
 - pouvoir trier la liste par catégories
 - liste pré-établie d'items courants
