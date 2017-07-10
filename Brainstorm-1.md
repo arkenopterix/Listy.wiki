@@ -18,7 +18,7 @@
 - bouton ajouter item
 
 _Exemple vue_
-file:///home/brieg/Projects/Listy/Listy_Phase1_Vue_List.jpg
+
 
 
 ### Fonctionnalités:
