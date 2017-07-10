@@ -18,7 +18,7 @@
 - bouton ajouter item
 
 _Exemple vue_
-
+[[images/Listy_Phase1_Vue_List.jpg]]
 
 
 ### Fonctionnalités:
