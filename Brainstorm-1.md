@@ -42,6 +42,8 @@ _Exemple vue_
 - bouton OK
 -bouton Cancel
 
+__Exemple de vue__
+[[images/Listy_Phase1_Vue_ItemEdit.jpg]]
 
 ### Fonctionnalités:
 - Créer item
@@ -57,6 +59,10 @@ _Exemple vue_
 ### Aspect
 - bordeau avec titre "Favoris"
 - liste des items favoris sauvegardés
+
+__Exemple de vue__
+[[images/Listy_Phase1_Vue_FavoriteList.jpg]]
+
 
 ### Fonctionnalités:
 - ajout de l'item favori à la liste de course courante avec la quantité souhaité
